@@ -1,4 +1,4 @@
-<img src="banner.webp" alt="Gustavo Henrique Martins" width="100%">
+<img src="banner.png" alt="Gustavo Henrique Martins" width="100%">
 
 ## 👨‍💻 Sobre mim
 
